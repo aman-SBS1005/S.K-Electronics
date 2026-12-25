@@ -1,64 +1,344 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Speaker company brochure</title>
-<meta name="claude:search" content="A one-page brochure website template for a loudspeaker maker. It covers the company, product range with specifications, manufacturing steps, custom orders and contact details, with bracketed placeholders to fill in.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<title>S.K Electronics car speakers</title>
+<meta name="claude:search" content="Website for S.K Electronics, a car speaker maker in New Delhi. It shows rotating 3D speaker models, product images for woofers, coaxials, component sets and bass tubes, a dealer price list request and contact details. Dark workshop look with copper accents.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef0f0;--panel:#fff;--ink:#161b1f;--mute:#525c63;--line:#cbd1d4;--copper:#b5622b}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111518;--panel:#1a2025;--ink:#e9edef;--mute:#a3adb4;--line:#333c43;--copper:#e0894d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#111518;--panel:#1a2025;--ink:#e9edef;--mute:#a3adb4;--line:#333c43;--copper:#e0894d;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
-.w{max-width:1040px;margin:auto;padding:0 20px}section{padding:56px 0;border-top:1px solid var(--line)}
-h1,h2,h3{line-height:1.15;margin:0 0 12px;text-wrap:balance;font-stretch:118%}h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800}h2{font-size:1.8rem}h3{font-size:1.1rem}p{max-width:65ch}
-.ph{border-bottom:2px dashed var(--copper)}a{color:inherit}a:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
-nav{display:flex;flex-wrap:wrap;gap:8px 24px;padding:18px 0;align-items:center}nav b{margin-right:auto}nav a{text-decoration:none}
-.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:40px 0 64px}.hero svg{width:100%;max-width:380px;justify-self:center}
-.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:4px;text-decoration:none;font-weight:600;margin:6px 10px 0 0}.btn.alt{background:none;color:var(--ink);border:1.5px solid var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}.item{border-top:3px solid var(--copper);padding-top:12px}.item p{margin:0;color:var(--mute)}
-.scroll{overflow-x:auto;background:var(--panel);border:1px solid var(--line)}table{border-collapse:collapse;width:100%;min-width:720px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line)}thead th{color:var(--mute);font-size:.85rem}
-.note{color:var(--mute);font-size:.9rem}@media(max-width:720px){.hero{grid-template-columns:1fr}}
+/* workshop-dark: copper voice coil on black cone; hero split, 3D shelf of products */
+:root{color-scheme:dark;--bg:#0b0d12;--panel:#151922;--line:#2a303d;--ink:#eef0f4;--mute:#9aa3b5;--copper:#d8925c;--c1:#d8925c;
+--display:'Barlow Condensed','Arial Narrow',sans-serif;--body:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;text-wrap:balance}h2{font-size:clamp(34px,5vw,52px);margin-bottom:10px}
+a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.btn{display:inline-block;padding:13px 24px;border-radius:8px;border:1px solid var(--line);background:var(--panel);font:600 16px var(--body);color:var(--ink);text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #05060a;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #05060a}.btn.hot{background:var(--copper);border-color:var(--copper);color:#1a0d03;box-shadow:0 5px 0 #8a4618}
+section{padding:72px 0}p.lead{color:var(--mute);max-width:60ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-#view-products[hidden],#view-home[hidden]{display:none}
-.topbar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}nav a[aria-current]{color:var(--copper);font-weight:700}
-.band{background:#161b1f;color:#eef0f0;padding:64px 0;background-image:repeating-radial-gradient(circle at 92% 50%,transparent 0 34px,rgba(210,122,63,.28) 34px 36px)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chips a{border:1px solid #6b747b;border-radius:99px;padding:7px 16px;text-decoration:none;background:#161b1f}.chips a:hover{border-color:#d27a3f}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:18px}.tile,.model{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
-.tile{text-decoration:none;transition:transform .2s,border-color .2s}.tile:hover{transform:translateY(-4px);border-color:var(--copper)}.tile svg{width:110px}.tile p{color:var(--mute);font-size:.95rem}.tile span{color:var(--copper);font-weight:700}
-.cat{scroll-margin-top:80px}.cathead{display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:center;margin-bottom:28px}.cathead svg{width:100%}.cathead ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}.cathead li{border:1px solid var(--line);border-radius:4px;padding:3px 10px;font-size:.85rem}
-.models{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.model{border-top:4px solid var(--copper);font-variant-numeric:tabular-nums}.model h3{font-size:1.5rem;margin:0}.size{margin:0 0 12px;color:var(--mute)}
-dl{margin:0 0 16px}dl div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.95rem}dt{color:var(--mute)}dd{margin:0;font-weight:600}dl .meter{display:block;padding:0;height:5px;border:0;background:var(--line);margin:2px 0}.meter i{display:block;height:100%;background:var(--copper)}.model>a{color:var(--copper);font-weight:700}
-.sample{margin:24px 0 0;border-left:4px solid var(--copper);padding:8px 14px;background:var(--panel)}
-.cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px;margin:24px 0 48px}.cta p{margin:0}
-#making .item{background:var(--panel);border-radius:0 0 8px 8px;padding:16px}section{scroll-margin-top:70px}
-@media(max-width:600px){.cathead{grid-template-columns:1fr}.cathead svg{width:140px}.topbar{position:static}}
-</style></head><body><div class="topbar"><div class="w"><nav aria-label="Main"><b><span class="ph">[Company name]</span></b><a href="#about">About</a><a href="#products" id="navp">Products</a><a href="#making">Manufacturing</a><a href="#contact">Contact</a></nav></div></div>
-<main id="view-home"><div class="w">
-<header class="hero"><div><h1>Loudspeakers built in <span class="ph">[city]</span></h1>
-<p><span class="ph">[Company name]</span> designs and manufactures speaker drivers and systems for audio brands, dealers and installers.</p>
-<a class="btn" href="#products">See the range</a><a class="btn alt" href="#contact">Request a quote</a></div><svg viewBox="0 0 400 400" role="img" aria-label="Front view of a loudspeaker driver">
-<circle cx="200" cy="200" r="192" fill="var(--ink)"/>
-<circle cx="200" cy="200" r="168" fill="none" stroke="var(--copper)" stroke-width="3"/>
-<circle cx="200" cy="200" r="148" fill="none" stroke="#777f85" stroke-width="16"/>
-<circle cx="200" cy="200" r="128" fill="#30373d"/>
-<g fill="none" stroke="#59626a"><circle cx="200" cy="200" r="108"/><circle cx="200" cy="200" r="90"/><circle cx="200" cy="200" r="72"/></g>
-<circle cx="200" cy="200" r="50" fill="var(--copper)"/><circle cx="184" cy="184" r="12" fill="#fff" opacity=".25"/>
-<g fill="#c9ced1"><circle cx="77" cy="77" r="6"/><circle cx="323" cy="77" r="6"/><circle cx="77" cy="323" r="6"/><circle cx="323" cy="323" r="6"/></g></svg></header>
-<section id="about"><h2>About us</h2><p>Founded in <span class="ph">[year]</span> by <span class="ph">[founder name]</span>, we make <span class="ph">[main product types]</span> at our <span class="ph">[size]</span> sq ft facility in <span class="ph">[city, state]</span>. We supply <span class="ph">[markets or customer types]</span>.</p></section>
-<section id="range"><h2>Product range</h2><div class="tiles"><a class="tile" href="#woofers"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#0d1114" /><circle cx="100" cy="100" r="72" fill="none" stroke="#6b747b" stroke-width="16"/><circle cx="100" cy="100" r="62" fill="#2c343a" /><circle cx="100" cy="100" r="46" fill="none" stroke="#59626a" stroke-width="1"/><circle cx="100" cy="100" r="28" fill="#d27a3f" /></svg><h3>Woofers</h3><p>Deep, controlled bass for home audio, car audio and two-way or three-way cabinets.</p><span>View models →</span></a><a class="tile" href="#tweeters"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="18" y="18" width="164" height="164" rx="34" fill="#0d1114"/><circle cx="100" cy="100" r="56" fill="none" stroke="#6b747b" stroke-width="8"/><circle cx="100" cy="100" r="40" fill="#d27a3f" /><circle cx="86" cy="86" r="10" fill="#fff" opacity=".3"/></svg><h3>Tweeters</h3><p>Clear, detailed highs that pair with our woofers and mid-range drivers.</p><span>View models →</span></a><a class="tile" href="#full-range"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#0d1114" /><circle cx="100" cy="100" r="70" fill="none" stroke="#6b747b" stroke-width="10"/><circle cx="100" cy="100" r="58" fill="#2c343a" /><path d="M100 58 L122 108 H78Z" fill="#d27a3f"/><circle cx="100" cy="108" r="22" fill="#d27a3f" /></svg><h3>Full-range drivers</h3><p>One driver covering voice and music where space and cost matter.</p><span>View models →</span></a><a class="tile" href="#pa"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="34" y="4" width="132" height="192" rx="8" fill="#0d1114"/><circle cx="100" cy="130" r="48" fill="none" stroke="#6b747b" stroke-width="9"/><circle cx="100" cy="130" r="20" fill="#d27a3f" /><path d="M62 30H138L118 62H82Z" fill="#2c343a" stroke="#6b747b"/></svg><h3>PA and stage speakers</h3><p>High output and rugged build for events, venues and rental use.</p><span>View models →</span></a></div></section><section id="making"><h2>How we make them</h2><div class="grid"><div class="item"><h3>Design</h3><p>Each driver is modelled and prototyped to the target response.</p></div><div class="item"><h3>Assembly</h3><p>Voice coil, spider, cone and surround are aligned and bonded.</p></div><div class="item"><h3>Testing</h3><p>Units are checked for impedance, frequency sweep, rub and buzz.</p></div><div class="item"><h3>Dispatch</h3><p>Speakers are packed to protect the cone and magnet in transit.</p></div></div>
-<p class="note">Confirm these steps match your own process.</p></section>
-<section><h2>Why work with us</h2><div class="grid"><div class="item"><h3>Custom and OEM orders</h3><p>Size, impedance, power and branding made to your brief.</p></div><div class="item"><h3>Quality</h3><p><span class="ph">[Certifications and test standards you actually hold]</span></p></div><div class="item"><h3>Warranty</h3><p><span class="ph">[Warranty period and terms]</span></p></div><div class="item"><h3>Orders</h3><p><span class="ph">[Minimum order quantity and lead time]</span></p></div></div></section>
-<section id="contact"><h2>Contact us</h2><p>Tell us the size, power, impedance and quantity you need, and we will reply with a quote.</p>
-<div class="grid"><div class="item"><h3>Phone</h3><p><span class="ph">[+91 phone number]</span></p></div><div class="item"><h3>Email</h3><p><span class="ph">[sales email]</span></p></div><div class="item"><h3>Factory address</h3><p><span class="ph">[street, city, PIN code]</span></p></div><div class="item"><h3>Business hours</h3><p><span class="ph">[days and times]</span></p></div></div></section>
+<style>
+header{position:sticky;top:0;z-index:9;background:rgba(11,13,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.logo{font:800 26px var(--display);letter-spacing:.5px;text-decoration:none}.logo b{color:var(--copper)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--mute);font-weight:500}nav a:hover{color:var(--ink)}
+</style>
+<header><div class="wrap">
+<a class="logo" href="#home"><b>S.K</b> Electronics</a>
+<nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button class="btn" id="mute" type="button" aria-pressed="true">Sound: on</button>
+</div></header>
+
+<main id="main">
+<style>
+#home{padding:40px 0 56px;background:radial-gradient(700px 500px at 75% 45%,#241a14,transparent 70%)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+h1{font-size:clamp(48px,7.4vw,92px);font-weight:800;margin-bottom:18px;text-shadow:0 2px 0 #7a4020,0 4px 0 #4a2613,0 14px 24px #000}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+#stage{position:relative;aspect-ratio:1;min-width:0;cursor:grab;touch-action:pan-y}#stage:active{cursor:grabbing}
+#stage canvas,#stage svg{position:absolute;inset:0;width:100%!important;height:100%!important}
+.hint{text-align:center;color:var(--mute);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.stats div{background:linear-gradient(160deg,#1c212d,#11141b);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 8px 0 #05060a}
+.stats b{display:block;font:700 28px var(--display);color:var(--copper)}
+@media(max-width:780px){.hero,.stats{grid-template-columns:1fr}}
+</style>
+<section id="home"><div class="wrap">
+<div class="hero">
+ <div>
+  <h1>Bass you can build a business on</h1>
+  <p class="lead">Car woofers, coaxials, component sets and bass tubes, made in New Delhi and supplied to dealers. OEM and private-label orders welcome.</p>
+  <div class="cta"><a class="btn hot js-wa" target="_blank" rel="noopener" href="#contact">Message on WhatsApp</a><a class="btn js-call" href="#contact">Call us</a></div>
+ </div>
+ <div>
+  <div id="stage" aria-label="3D model of a 12 inch subwoofer. Drag to rotate.">
+   <svg viewBox="0 0 200 200" id="fallback"><circle cx="100" cy="100" r="90" fill="#2b303b"/><circle cx="100" cy="100" r="76" fill="#0e1015" stroke="#3a404d" stroke-width="9"/><circle cx="100" cy="100" r="48" fill="#1a1e27"/><circle cx="100" cy="100" r="24" fill="#e8894a"/></svg>
+  </div>
+  <p class="hint">12 inch subwoofer model. Drag to turn it.</p>
+  <div style="display:grid;justify-items:center;gap:12px;margin-top:12px">
+   <button class="btn hot" id="bass" type="button">▶ Hit the bass</button>
+   <canvas id="meter" width="320" height="48" style="max-width:100%" aria-hidden="true"></canvas>
+  </div>
+ </div>
+</div>
+<div class="stats">
+ <div><b>Made in-house</b>Production under our own roof</div>
+ <div><b>Every unit tested</b>Sound-checked before it ships</div>
+ <div><b>12 months</b>Dealer warranty</div>
+</div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;margin-top:38px;perspective:1100px}
+a.card{display:block;text-decoration:none}.more{display:inline-block;margin-top:14px;font-weight:600;color:var(--c1)}
+.card:hover{border-color:var(--c1);box-shadow:0 18px 36px #000a}
+.custom{margin-top:30px;padding:16px 22px;border-radius:12px;font-weight:600;color:var(--ink);background:var(--panel);border-left:4px solid var(--copper)}
+.card{background:linear-gradient(165deg,#1d2230,#10131a);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 18px 30px #0008;transform-style:preserve-3d;transition:transform .2s}
+.shot{aspect-ratio:4/3;border-radius:10px;background:radial-gradient(circle at 50% 40%,#353a45,#141820 75%);display:grid;place-items:center}
+.shot img{width:100%;height:100%;object-fit:contain;transform:translateZ(45px);filter:drop-shadow(0 14px 12px #000a)}
+.card h3{font-size:27px;margin:16px 0 4px}.card p{color:var(--mute);font-size:15px}
+.sizes{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.sizes span{border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:14px;font-variant-numeric:tabular-nums}
+</style>
+<section id="products"><div class="wrap">
+<h2>Our products</h2><p class="lead">Ask for the dealer price list to see models and rates in each size.</p>
+<div class="grid">
+ <a class="card" href="#p-woofer" ><div class="shot"><img data-model="woofer" alt="Woofer"></div><h3>Woofers and subwoofers</h3><p>Deep, controlled low end for boot builds.</p><div class="sizes"><span>8"</span><span>10"</span><span>12"</span><span>15"</span></div><span class="more">View details →</span></a>
+ <a class="card" href="#p-coaxial" ><div class="shot"><img data-model="coaxial" alt="Pair of coaxial speakers"></div><h3>Coaxial speakers</h3><p>Woofer and tweeter in one frame for door and rear fitment.</p><div class="sizes"><span>4"</span><span>5.25"</span><span>6.5"</span><span>6x9"</span></div><span class="more">View details →</span></a>
+ <a class="card" href="#p-component" ><div class="shot"><img data-model="component" alt="Component speaker set"></div><h3>Component sets</h3><p>Separate woofers, tweeters and crossovers for a clearer front stage.</p><div class="sizes"><span>5.25"</span><span>6.5"</span></div><span class="more">View details →</span></a>
+ <a class="card" href="#p-tube" ><div class="shot"><img data-model="tube" alt="Bass tube enclosure"></div><h3>Bass tubes and enclosures</h3><p>Carpeted, ready-to-fit cabinets.</p><div class="sizes"><span>8"</span><span>10"</span><span>12"</span></div><span class="more">View details →</span></a>
+</div>
+<p class="custom">We take custom orders under your private label: your brand name, logo and packaging. Message us with your requirement.</p>
+</div></section>
+
+<style>
+#about{background:#10131a;border-block:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{display:grid;gap:12px;background:var(--panel);padding:24px;border-radius:16px;border:1px solid var(--line);box-shadow:0 12px 0 #05060a}
+label{display:grid;gap:4px;font-weight:500}input{padding:11px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px var(--body);min-width:0}
+#out{font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+@media(max-width:780px){.two{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap two">
+ <div><h2>About us</h2><p class="lead">S.K Electronics is a small car speaker maker in New Delhi. We build in-house, test every unit for sound, and support our dealers with a 12-month warranty. We also build for other brands on an OEM or private-label basis.</p></div>
+ <form id="dealer">
+  <h3 style="font-size:30px">Get the dealer price list</h3>
+  <label for="city">Your city<input id="city" required></label>
+  <label for="stock">Products you stock<input id="stock" placeholder="Woofers, coaxials" required></label>
+  <button class="btn hot" type="submit">Prepare my message</button>
+  <p id="out">We reply the same working day.</p>
+ </form>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.contact div{border-left:3px solid var(--copper);padding:4px 16px;overflow-wrap:anywhere}.contact b{display:block;font:700 22px var(--display)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:14px}
+</style>
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<div class="contact">
+ <div><b>Phone</b><a class="js-call js-phone" href="#contact">+91 98765 43210</a></div>
+ <div><b>Email</b><a class="js-mail" href="#contact">sales@skelectronics.example</a></div>
+ <div><b>Factory</b>Plot 14, Industrial Area, Phase II, New Delhi 110020</div>
+ <div><b>Hours</b>Monday to Saturday, 10 am to 7 pm</div>
+</div>
+</div></section>
+</main>
+<style>
+[hidden]{display:none!important}
+#detail{padding:32px 0 72px}#detail .two{margin-top:20px;align-items:center}
+#dstage{position:relative;aspect-ratio:4/3;min-width:0;border-radius:18px;cursor:grab;touch-action:pan-y;background:radial-gradient(circle at 50% 40%,#353a45,#141820 75%)}
+#dstage canvas,#dstage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#dstage.has-photo canvas{display:none}#dphoto{z-index:1;border-radius:18px}.shot img.photo{object-fit:cover;border-radius:10px;filter:none;transform:none}
+#detail h1{font-size:clamp(40px,5.5vw,66px)}#detail ul{margin:18px 0 18px 20px}
+#dsizes{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 22px}
+#dsizes button{padding:7px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px var(--body);cursor:pointer}
+#dsizes button[aria-pressed="true"]{background:var(--c1);border-color:var(--c1);color:#0b0d12}
+</style>
+<main id="detail" hidden><div class="wrap">
+<a class="btn" href="#products">← All products</a>
+<div class="two">
+ <div><div id="dstage" aria-label="Product view"><img id="dphoto" alt="" hidden></div><p class="hint" id="dhint">Drag to turn the model.</p></div>
+ <div>
+  <h1 id="dname"></h1><p class="lead" id="dtext"></p><ul id="dlist"></ul>
+  <b>Choose a size</b><div id="dsizes"></div>
+  <a class="btn hot" id="denq" target="_blank" rel="noopener" href="#contact">Enquire on WhatsApp</a>
+ </div>
+</div>
+<p class="custom">We take custom orders under your private label: your brand name, logo and packaging. Message us with your requirement.</p>
 </div></main>
-<main id="view-products" hidden><div class="band"><div class="w"><h1>Our product range</h1><p>Drivers and speakers for audio brands, dealers and installers. Custom sizes and ratings on request.</p><div class="chips"><a href="#woofers">Woofers</a><a href="#tweeters">Tweeters</a><a href="#full-range">Full-range drivers</a><a href="#pa">PA and stage speakers</a></div></div></div>
-<div class="w"><p class="sample">Sample models and figures. Replace them with your measured specifications before publishing.</p><section class="cat" id="woofers"><div class="cathead"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#0d1114" /><circle cx="100" cy="100" r="72" fill="none" stroke="#6b747b" stroke-width="16"/><circle cx="100" cy="100" r="62" fill="#2c343a" /><circle cx="100" cy="100" r="46" fill="none" stroke="#59626a" stroke-width="1"/><circle cx="100" cy="100" r="28" fill="#d27a3f" /></svg><div><h2>Woofers</h2><p>Deep, controlled bass for home audio, car audio and two-way or three-way cabinets.</p><ul><li>Home theatre</li><li>Car audio</li><li>Studio monitors</li></ul></div></div><div class="models"><article class="model"><h3>WF-65</h3><p class="size">6.5 in</p><dl><div><dt>Power (RMS)</dt><dd>60 W</dd></div><div class="meter" aria-hidden="true"><i style="width:24%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>55 Hz – 4 kHz</dd></div><div><dt>Sensitivity</dt><dd>89 dB</dd></div></dl><a href="#contact" aria-label="Enquire about WF-65">Enquire about WF-65</a></article><article class="model"><h3>WF-100</h3><p class="size">10 in</p><dl><div><dt>Power (RMS)</dt><dd>150 W</dd></div><div class="meter" aria-hidden="true"><i style="width:39%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>45 Hz – 3 kHz</dd></div><div><dt>Sensitivity</dt><dd>92 dB</dd></div></dl><a href="#contact" aria-label="Enquire about WF-100">Enquire about WF-100</a></article><article class="model"><h3>WF-150</h3><p class="size">15 in</p><dl><div><dt>Power (RMS)</dt><dd>400 W</dd></div><div class="meter" aria-hidden="true"><i style="width:63%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>40 Hz – 2 kHz</dd></div><div><dt>Sensitivity</dt><dd>96 dB</dd></div></dl><a href="#contact" aria-label="Enquire about WF-150">Enquire about WF-150</a></article></div></section><section class="cat" id="tweeters"><div class="cathead"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="18" y="18" width="164" height="164" rx="34" fill="#0d1114"/><circle cx="100" cy="100" r="56" fill="none" stroke="#6b747b" stroke-width="8"/><circle cx="100" cy="100" r="40" fill="#d27a3f" /><circle cx="86" cy="86" r="10" fill="#fff" opacity=".3"/></svg><div><h2>Tweeters</h2><p>Clear, detailed highs that pair with our woofers and mid-range drivers.</p><ul><li>Hi-fi systems</li><li>Car audio</li><li>PA tops</li></ul></div></div><div class="models"><article class="model"><h3>TW-25S</h3><p class="size">1 in silk dome</p><dl><div><dt>Power (RMS)</dt><dd>30 W</dd></div><div class="meter" aria-hidden="true"><i style="width:17%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>2 – 20 kHz</dd></div><div><dt>Sensitivity</dt><dd>90 dB</dd></div></dl><a href="#contact" aria-label="Enquire about TW-25S">Enquire about TW-25S</a></article><article class="model"><h3>TW-25T</h3><p class="size">1 in titanium</p><dl><div><dt>Power (RMS)</dt><dd>40 W</dd></div><div class="meter" aria-hidden="true"><i style="width:20%"></i></div><div><dt>Impedance</dt><dd>4 Ω</dd></div><div><dt>Response</dt><dd>2.5 – 20 kHz</dd></div><div><dt>Sensitivity</dt><dd>93 dB</dd></div></dl><a href="#contact" aria-label="Enquire about TW-25T">Enquire about TW-25T</a></article><article class="model"><h3>TW-CD</h3><p class="size">1.4 in compression</p><dl><div><dt>Power (RMS)</dt><dd>80 W</dd></div><div class="meter" aria-hidden="true"><i style="width:28%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>1.2 – 18 kHz</dd></div><div><dt>Sensitivity</dt><dd>106 dB</dd></div></dl><a href="#contact" aria-label="Enquire about TW-CD">Enquire about TW-CD</a></article></div></section><section class="cat" id="full-range"><div class="cathead"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#0d1114" /><circle cx="100" cy="100" r="70" fill="none" stroke="#6b747b" stroke-width="10"/><circle cx="100" cy="100" r="58" fill="#2c343a" /><path d="M100 58 L122 108 H78Z" fill="#d27a3f"/><circle cx="100" cy="108" r="22" fill="#d27a3f" /></svg><div><h2>Full-range drivers</h2><p>One driver covering voice and music where space and cost matter.</p><ul><li>Portable speakers</li><li>Public address</li><li>Appliances</li></ul></div></div><div class="models"><article class="model"><h3>FR-20</h3><p class="size">2 in</p><dl><div><dt>Power (RMS)</dt><dd>10 W</dd></div><div class="meter" aria-hidden="true"><i style="width:10%"></i></div><div><dt>Impedance</dt><dd>4 Ω</dd></div><div><dt>Response</dt><dd>180 Hz – 18 kHz</dd></div><div><dt>Sensitivity</dt><dd>84 dB</dd></div></dl><a href="#contact" aria-label="Enquire about FR-20">Enquire about FR-20</a></article><article class="model"><h3>FR-40</h3><p class="size">4 in</p><dl><div><dt>Power (RMS)</dt><dd>25 W</dd></div><div class="meter" aria-hidden="true"><i style="width:16%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>100 Hz – 17 kHz</dd></div><div><dt>Sensitivity</dt><dd>88 dB</dd></div></dl><a href="#contact" aria-label="Enquire about FR-40">Enquire about FR-40</a></article><article class="model"><h3>FR-80</h3><p class="size">8 in</p><dl><div><dt>Power (RMS)</dt><dd>60 W</dd></div><div class="meter" aria-hidden="true"><i style="width:24%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>80 Hz – 15 kHz</dd></div><div><dt>Sensitivity</dt><dd>93 dB</dd></div></dl><a href="#contact" aria-label="Enquire about FR-80">Enquire about FR-80</a></article></div></section><section class="cat" id="pa"><div class="cathead"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="34" y="4" width="132" height="192" rx="8" fill="#0d1114"/><circle cx="100" cy="130" r="48" fill="none" stroke="#6b747b" stroke-width="9"/><circle cx="100" cy="130" r="20" fill="#d27a3f" /><path d="M62 30H138L118 62H82Z" fill="#2c343a" stroke="#6b747b"/></svg><div><h2>PA and stage speakers</h2><p>High output and rugged build for events, venues and rental use.</p><ul><li>Live events</li><li>Auditoriums</li><li>Rental fleets</li></ul></div></div><div class="models"><article class="model"><h3>PA-10</h3><p class="size">10 in</p><dl><div><dt>Power (RMS)</dt><dd>200 W</dd></div><div class="meter" aria-hidden="true"><i style="width:45%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>70 Hz – 3.5 kHz</dd></div><div><dt>Sensitivity</dt><dd>95 dB</dd></div></dl><a href="#contact" aria-label="Enquire about PA-10">Enquire about PA-10</a></article><article class="model"><h3>PA-15</h3><p class="size">15 in</p><dl><div><dt>Power (RMS)</dt><dd>500 W</dd></div><div class="meter" aria-hidden="true"><i style="width:71%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>45 Hz – 3 kHz</dd></div><div><dt>Sensitivity</dt><dd>98 dB</dd></div></dl><a href="#contact" aria-label="Enquire about PA-15">Enquire about PA-15</a></article><article class="model"><h3>PA-18S</h3><p class="size">18 in subwoofer</p><dl><div><dt>Power (RMS)</dt><dd>1000 W</dd></div><div class="meter" aria-hidden="true"><i style="width:100%"></i></div><div><dt>Impedance</dt><dd>8 Ω</dd></div><div><dt>Response</dt><dd>35 Hz – 500 Hz</dd></div><div><dt>Sensitivity</dt><dd>97 dB</dd></div></dl><a href="#contact" aria-label="Enquire about PA-18S">Enquire about PA-18S</a></article></div></section>
-<div class="cta"><div><h2>Need something different?</h2><p>Send us your size, power, impedance and quantity for a custom or OEM quote from <span class="ph">[Company name]</span>.</p></div><a class="btn" href="#contact">Request a quote</a></div></div></main>
-<div class="w"><footer><section class="note">© 2026 <span class="ph">[Registered company name]</span> · GSTIN <span class="ph">[number]</span></section></footer></div>
+<footer><div class="wrap">S.K Electronics, New Delhi · GSTIN: <span class="js-gstin">[your 15-character GSTIN]</span></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-const ids=['products','woofers','tweeters','full-range','pa'];
-function route(){const h=location.hash.slice(1),p=ids.includes(h);
-document.getElementById('view-home').hidden=p;document.getElementById('view-products').hidden=!p;
-const n=document.getElementById('navp');p?n.setAttribute('aria-current','page'):n.removeAttribute('aria-current');
-const t=h&&h!=='products'&&document.getElementById(h);t?t.scrollIntoView():scrollTo({top:0,behavior:'instant'})}
-addEventListener('hashchange',route);route();
-</script></body></html>
+// EDIT YOUR CONTACT DETAILS HERE
+const BIZ={gstin:"[your 15-character GSTIN]",phone:"+91 98765 43210",email:"sales@skelectronics.example"};
+document.querySelector(".js-gstin").textContent=BIZ.gstin;
+const digits=BIZ.phone.replace(/\D/g,"");
+document.querySelectorAll(".js-call").forEach(a=>a.href="tel:+"+digits);
+document.querySelectorAll(".js-phone").forEach(a=>a.textContent=BIZ.phone);
+document.querySelectorAll(".js-mail").forEach(a=>{a.href="mailto:"+BIZ.email;a.textContent=BIZ.email});
+document.querySelectorAll(".js-wa").forEach(a=>a.href="https://wa.me/"+digits);
+
+document.getElementById("dealer").addEventListener("submit",e=>{
+ e.preventDefault();
+ const msg="Hello, I am a dealer in "+city.value+". I stock: "+stock.value+". Please send the price list.";
+ const a=document.createElement("a");a.className="btn";a.target="_blank";a.rel="noopener";
+ a.href="https://wa.me/"+digits+"?text="+encodeURIComponent(msg);a.textContent="Open in WhatsApp";
+ out.replaceChildren(msg,document.createElement("br"),a);
+});
+
+// real photos: put files in a "photos" folder next to index.html
+const PHOTOS={woofer:"photos/woofer.jpg",coaxial:"photos/coaxial.jpg",component:"photos/component.jpg",tube:"photos/tube.jpg"};
+const real={};
+for(const [k,src] of Object.entries(PHOTOS)){const i=new Image();i.onload=()=>{real[k]=src;
+ const c=document.querySelector('img[data-model="'+k+'"]');c.src=src;c.classList.add("photo");if(current===k)route()};i.src=src}
+
+// sound effects, made in the browser (no audio files)
+let ac,an,muted=false,kick=0;
+function tone(f1,f2,dur,vol,type="sine",when=0){
+ if(muted)return;
+ try{
+  if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();an=ac.createAnalyser();an.fftSize=64;an.connect(ac.destination)}
+  ac.resume();const t=ac.currentTime+when,o=ac.createOscillator(),g=ac.createGain();o.type=type;
+  o.frequency.setValueAtTime(f1,t);o.frequency.exponentialRampToValueAtTime(f2,t+dur);
+  g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+dur);
+  o.connect(g).connect(an);o.start(t);o.stop(t+dur);
+ }catch(e){}
+}
+const tick=()=>tone(1400,900,.05,.08,"triangle"),thump=()=>tone(140,45,.28,.5);
+document.getElementById("mute").onclick=e=>{muted=!muted;e.target.textContent="Sound: "+(muted?"off":"on");e.target.setAttribute("aria-pressed",!muted);tick()};
+document.getElementById("bass").onclick=()=>{if(muted)document.getElementById("mute").click();
+ [0,.45,.9,1.1,1.55].forEach(w=>{tone(150,42,.38,.8,"sine",w);setTimeout(()=>kick=1,w*1000)})};
+document.addEventListener("click",e=>{const el=e.target.closest("a,button");if(!el||el.id==="bass"||el.id==="mute")return;el.matches(".card")?thump():tick()});
+(function meter(){requestAnimationFrame(meter);const c=document.getElementById("meter"),x=c.getContext("2d"),d=new Uint8Array(32);
+ if(an&&!muted)an.getByteFrequencyData(d);x.clearRect(0,0,320,48);x.fillStyle="#d8925c";
+ for(let i=0;i<32;i++){const h=3+d[i<16?15-i:i-16]/255*45;x.fillRect(i*10+2,48-h,6,h)}})();
+
+// product pages
+const P={
+ woofer:{name:"Woofers and subwoofers",sizes:['8"','10"','12"','15"'],text:"Built for the low notes. Fit them in a boot enclosure for deep, controlled bass.",list:["Sound-tested before it ships","12-month dealer warranty","Made in-house in New Delhi"]},
+ coaxial:{name:"Coaxial speakers",sizes:['4"','5.25"','6.5"','6x9"'],text:"A woofer and tweeter in one frame. A simple upgrade for door and rear-deck positions.",list:["Sound-tested before it ships","12-month dealer warranty","Round sizes and 6x9 oval (the model shows a round one)"]},
+ component:{name:"Component sets",sizes:['5.25"','6.5"'],text:"Separate woofers, tweeters and crossovers, so vocals and detail come from where you place them.",list:["Sound-tested before it ships","12-month dealer warranty","Tweeters mount separately from the woofers"]},
+ tube:{name:"Bass tubes and enclosures",sizes:['8"','10"','12"'],text:"A carpeted cabinet that is ready to fit, for added bass without building a box.",list:["Sound-tested before it ships","12-month dealer warranty","Ask us about enclosure-only orders"]}
+};
+let showModel=null,current=null;
+function enquiry(p,size){denq.href="https://wa.me/"+digits+"?text="+encodeURIComponent("Hello, please send details and dealer price for "+p.name+(size?", size "+size:"")+".")}
+function route(){
+ const key=location.hash.slice(1).replace("p-",""),p=location.hash.startsWith("#p-")&&P[key];
+ main.hidden=!!p;detail.hidden=!p;current=p?key:null;
+ if(!p){const el=location.hash&&document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView();return}
+ dname.textContent=p.name;dtext.textContent=p.text;
+ dlist.replaceChildren(...p.list.map(t=>Object.assign(document.createElement("li"),{textContent:t})));
+ dsizes.replaceChildren(...p.sizes.map(z=>{const b=Object.assign(document.createElement("button"),{type:"button",textContent:z});b.setAttribute("aria-pressed","false");
+  b.onclick=()=>{dsizes.querySelectorAll("button").forEach(o=>o.setAttribute("aria-pressed",o===b));enquiry(p,z)};return b}));
+ dphoto.hidden=!real[key];if(real[key]){dphoto.src=real[key];dphoto.alt=p.name}
+ dstage.classList.toggle("has-photo",!!real[key]);dhint.hidden=!!real[key];
+ enquiry(p);window.scrollTo({top:0,behavior:"instant"});
+ if(showModel)showModel(key);
+}
+addEventListener("hashchange",route);route();
+
+// card tilt
+document.querySelectorAll(".card").forEach(c=>{
+ c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`});
+ c.addEventListener("pointerleave",()=>c.style.transform="");
+});
+
+// ---------- 3D models ----------
+(function(){
+if(!window.THREE)return;
+const T=THREE;
+const mat=(color,metalness,roughness)=>new T.MeshStandardMaterial({color,metalness,roughness,side:T.DoubleSide});
+const M={frame:mat(0x4a505c,.9,.35),chrome:mat(0xd9dde6,1,.18),rubber:mat(0x15161a,.1,.75),cone:mat(0x23262e,.45,.42),copper:mat(0xe8894a,.95,.28),carpet:mat(0x23252b,0,1),magnet:mat(0x16181d,.7,.5)};
+const mesh=(g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);return o};
+const lathe=(pts,m)=>{const o=mesh(new T.LatheGeometry(pts.map(p=>new T.Vector2(p[0],p[1])),96),m);o.rotation.x=Math.PI/2;return o};
+const cyl=(r1,r2,h,m,z)=>{const o=mesh(new T.CylinderGeometry(r1,r2,h,64),m,0,0,z);o.rotation.x=Math.PI/2;return o};
+
+function woofer(){
+ const g=new T.Group();
+ g.add(lathe([[1.1,-.08],[1.11,.1],[1.19,.15],[1.29,.11],[1.3,-.02],[1.16,-.1]],M.frame));
+ g.add(mesh(new T.TorusGeometry(1.14,.022,12,96),M.copper,0,0,.15));
+ g.add(mesh(new T.TorusGeometry(.97,.13,24,96),M.rubber,0,0,.02));
+ g.add(lathe([[.34,-.42],[.55,-.3],[.74,-.17],[.87,.01]],M.cone));
+ [.55,.71].forEach((r,i)=>g.add(mesh(new T.TorusGeometry(r,.009,8,96),M.frame,0,0,i?-.175:-.29)));
+ const cap=mesh(new T.SphereGeometry(.42,48,24,0,Math.PI*2,0,.95),M.chrome,0,0,-.64);cap.rotation.x=Math.PI/2;g.add(cap);
+ g.add(mesh(new T.TorusGeometry(.35,.03,12,64),M.copper,0,0,-.39));
+ for(let i=0;i<8;i++){const a=i*Math.PI/4+.39;
+  g.add(mesh(new T.SphereGeometry(.045,16,12),M.chrome,Math.cos(a)*1.21,Math.sin(a)*1.21,.15));
+  const s=mesh(new T.BoxGeometry(.09,.05,.92),M.frame,Math.cos(a)*.87,Math.sin(a)*.87,-.43);
+  s.lookAt(Math.cos(a)*.45,Math.sin(a)*.45,-.82);g.add(s);}
+ g.add(cyl(.52,.52,.1,M.chrome,-.8),cyl(.7,.7,.34,M.magnet,-1.02),cyl(.62,.62,.08,M.chrome,-1.23),cyl(.2,.2,.04,M.copper,-1.29));
+ return g;
+}
+function tweeter(){
+ const g=new T.Group();
+ g.add(cyl(.42,.46,.28,M.frame,-.1),mesh(new T.TorusGeometry(.33,.07,16,64),M.chrome,0,0,.05));
+ const d=mesh(new T.SphereGeometry(.26,48,24,0,Math.PI*2,0,Math.PI/2),M.copper,0,0,.03);d.rotation.x=Math.PI/2;d.scale.y=.6;g.add(d);
+ return g;
+}
+function coax(){
+ const g=woofer(),t=tweeter();t.scale.setScalar(.75);t.position.z=.08;g.add(t);
+ g.add(cyl(.07,.07,.6,M.magnet,-.3));return g;
+}
+function coaxPair(){
+ const g=new T.Group();
+ [[-.98,.12,.35],[.98,-.12,-.35]].forEach(p=>{const s=coax();s.scale.setScalar(.82);s.position.set(p[0],p[1],p[2]*-.5);s.rotation.y=p[2];g.add(s)});
+ return g;
+}
+function component(){
+ const g=new T.Group(),w=woofer(),a=tweeter(),b=tweeter();
+ w.position.set(-.55,.1,0);a.position.set(1.15,.75,.2);b.position.set(1.55,.05,.4);
+ const x=new T.Group();x.add(mesh(new T.BoxGeometry(1.15,.62,.35),M.magnet),mesh(new T.BoxGeometry(.95,.06,.02),M.copper,0,.1,.19),mesh(new T.BoxGeometry(.6,.06,.02),M.chrome,-.17,-.08,.19));
+ x.position.set(1.05,-.85,.5);g.add(w,a,b,x);return g;
+}
+function tube(){
+ const g=new T.Group();
+ const body=mesh(new T.CylinderGeometry(1.36,1.36,3.2,96,1,true),M.carpet);body.rotation.z=Math.PI/2;g.add(body);
+ [-1.6,1.6].forEach(x=>{const e=mesh(new T.RingGeometry(1.17,1.36,96),M.carpet,x,0,0);e.rotation.y=Math.PI/2;g.add(e)});
+ [-1.6,-1.1,1.1,1.6].forEach(x=>{const r=mesh(new T.TorusGeometry(1.36,.04,12,96),Math.abs(x)>1.3?M.chrome:M.copper,x,0,0);r.rotation.y=Math.PI/2;g.add(r)});
+ [-1,1].forEach(s=>{const w=woofer();w.scale.setScalar(.95);w.rotation.y=s*Math.PI/2;w.position.x=s*1.58;g.add(w)});
+ return g;
+}
+
+// colour themes: accent + cone tint
+const COL=Object.fromEntries(["woofer","coaxial","component","tube"].map(k=>[k,[0xd8925c,0x23262e,0x8fa3c4]]));
+function build(key,fn){const [a,cone]=COL[key];M.copper=mat(a,.75,.28);M.cone=mat(cone,.45,.38);M.chrome=mat(0xeef0ff,1,.16);return fn()}
+
+// reflections and lights
+function setup(renderer){
+ renderer.outputEncoding=T.sRGBEncoding;
+ const c=document.createElement("canvas");c.width=512;c.height=256;const x=c.getContext("2d");
+ const gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#aab4c8");gr.addColorStop(.5,"#2a2f3b");gr.addColorStop(1,"#0a0b0e");x.fillStyle=gr;x.fillRect(0,0,512,256);
+ [["#fff",60,40,90,50],["#fff",330,60,40,80],["#d8925c",220,110,50,40]].forEach(([f,...r])=>{x.fillStyle=f;x.fillRect(...r)});
+ const tex=new T.CanvasTexture(c);tex.mapping=T.EquirectangularReflectionMapping;tex.encoding=T.sRGBEncoding;
+ const env=new T.PMREMGenerator(renderer).fromEquirectangular(tex).texture;
+ return (model,key)=>{const s=new T.Scene();s.environment=env;
+  const k=new T.DirectionalLight(0xffffff,1.1);k.position.set(-3,4,5);
+  const r=new T.DirectionalLight(COL[key][0],1.3);r.position.set(5,-1,1.5);
+  const l=new T.DirectionalLight(COL[key][2],.7);l.position.set(-5,-2,1);
+  s.add(k,r,l,new T.AmbientLight(0x8090b0,.5),model);return s};
+}
+try{
+ const shots={woofer:[woofer,6.2,-.5],coaxial:[coaxPair,8,0],component:[component,8.4,-.15],tube:[tube,9.6,-.6]};
+ // product images, rendered from the models
+ const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+ R.setSize(800,600);const make=setup(R);
+ document.querySelectorAll("img[data-model]").forEach(img=>{
+  const key=img.dataset.model,[fn,dist,ry]=shots[key],m=build(key,fn);m.rotation.set(.18,ry,0);
+  const cam=new T.PerspectiveCamera(32,4/3,.1,50);cam.position.z=dist;
+  R.render(make(m,key),cam);img.src=R.domElement.toDataURL("image/png");
+ });
+ R.dispose();R.forceContextLoss();
+
+ // live, draggable viewers
+ const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ function viewer(stage,aspect){
+  const H=new T.WebGLRenderer({antialias:true,alpha:true});H.setPixelRatio(Math.min(devicePixelRatio,2));
+  const make=setup(H),cam=new T.PerspectiveCamera(32,aspect,.1,50);
+  let model,scene,ry=0,rx=.18,drag=null,t=0;
+  stage.appendChild(H.domElement);
+  new ResizeObserver(()=>{if(stage.clientWidth)H.setSize(stage.clientWidth,stage.clientWidth/aspect,false)}).observe(stage);
+  stage.addEventListener("pointerdown",e=>{drag=[e.clientX,e.clientY];stage.setPointerCapture(e.pointerId)});
+  stage.addEventListener("pointermove",e=>{if(!drag)return;ry+=(e.clientX-drag[0])*.01;rx=Math.max(-.8,Math.min(.8,rx+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY]});
+  ["pointerup","pointercancel"].forEach(n=>stage.addEventListener(n,()=>drag=null));
+  (function loop(){requestAnimationFrame(loop);if(!model||!stage.clientWidth)return;if(!still)t+=.016;
+   model.rotation.set(rx,ry+Math.sin(t*.6)*.35,0);if(stage.id==="stage"){model.scale.setScalar(1+kick*.07);kick*=.86}H.render(scene,cam)})();
+  return (key,fn,dist,angle)=>{model=build(key,fn);scene=make(model,key);cam.position.z=dist;ry=angle;rx=.18};
+ }
+ viewer(document.getElementById("stage"),1)("woofer",woofer,5.1,-.55);
+ document.getElementById("fallback").style.display="none";
+ const dview=viewer(document.getElementById("dstage"),4/3);
+ showModel=key=>dview(key,...shots[key]);
+ if(current)showModel(current);
+}catch(err){console.warn("3D unavailable",err)}
+})();
+</script>
+</body>
+</html>
